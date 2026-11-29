@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2076-process-restricted-friend-requests) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -258,4 +259,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
