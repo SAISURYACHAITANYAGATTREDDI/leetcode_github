@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
