@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -310,4 +311,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2301-match-substring-after-replacement) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
