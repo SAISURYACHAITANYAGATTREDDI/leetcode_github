@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3665-twisted-mirror-path-count](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Matrix
 |  |
