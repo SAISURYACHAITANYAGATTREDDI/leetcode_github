@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3894-traffic-signal-color) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
