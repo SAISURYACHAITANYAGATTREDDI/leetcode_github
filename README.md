@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/0278-first-bad-version) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3934-smallest-unique-subarray](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/3934-smallest-unique-subarray) |
 ## Memoization
@@ -357,4 +358,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SAISURYACHAITANYAGATTREDDI/leetcode_github/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
